@@ -1,0 +1,407 @@
+{
+  "count": 100,
+  "grid": 24,
+  "stroke": 1.5,
+  "icons": [
+    {
+      "name": "home",
+      "file": "home.svg"
+    },
+    {
+      "name": "home-search",
+      "file": "home-search.svg"
+    },
+    {
+      "name": "home-heart",
+      "file": "home-heart.svg"
+    },
+    {
+      "name": "home-check",
+      "file": "home-check.svg"
+    },
+    {
+      "name": "home-key",
+      "file": "home-key.svg"
+    },
+    {
+      "name": "building",
+      "file": "building.svg"
+    },
+    {
+      "name": "building-office",
+      "file": "building-office.svg"
+    },
+    {
+      "name": "apartment",
+      "file": "apartment.svg"
+    },
+    {
+      "name": "townhouse",
+      "file": "townhouse.svg"
+    },
+    {
+      "name": "cottage",
+      "file": "cottage.svg"
+    },
+    {
+      "name": "villa",
+      "file": "villa.svg"
+    },
+    {
+      "name": "warehouse",
+      "file": "warehouse.svg"
+    },
+    {
+      "name": "storefront",
+      "file": "storefront.svg"
+    },
+    {
+      "name": "land-plot",
+      "file": "land-plot.svg"
+    },
+    {
+      "name": "key",
+      "file": "key.svg"
+    },
+    {
+      "name": "door",
+      "file": "door.svg"
+    },
+    {
+      "name": "window",
+      "file": "window.svg"
+    },
+    {
+      "name": "roof",
+      "file": "roof.svg"
+    },
+    {
+      "name": "stairs",
+      "file": "stairs.svg"
+    },
+    {
+      "name": "elevator",
+      "file": "elevator.svg"
+    },
+    {
+      "name": "garage",
+      "file": "garage.svg"
+    },
+    {
+      "name": "pool",
+      "file": "pool.svg"
+    },
+    {
+      "name": "garden",
+      "file": "garden.svg"
+    },
+    {
+      "name": "tree",
+      "file": "tree.svg"
+    },
+    {
+      "name": "fence",
+      "file": "fence.svg"
+    },
+    {
+      "name": "bed",
+      "file": "bed.svg"
+    },
+    {
+      "name": "bed-double",
+      "file": "bed-double.svg"
+    },
+    {
+      "name": "bath",
+      "file": "bath.svg"
+    },
+    {
+      "name": "shower",
+      "file": "shower.svg"
+    },
+    {
+      "name": "kitchen",
+      "file": "kitchen.svg"
+    },
+    {
+      "name": "sofa",
+      "file": "sofa.svg"
+    },
+    {
+      "name": "lamp",
+      "file": "lamp.svg"
+    },
+    {
+      "name": "fireplace",
+      "file": "fireplace.svg"
+    },
+    {
+      "name": "ac",
+      "file": "ac.svg"
+    },
+    {
+      "name": "wifi",
+      "file": "wifi.svg"
+    },
+    {
+      "name": "parking",
+      "file": "parking.svg"
+    },
+    {
+      "name": "car",
+      "file": "car.svg"
+    },
+    {
+      "name": "map-pin",
+      "file": "map-pin.svg"
+    },
+    {
+      "name": "map",
+      "file": "map.svg"
+    },
+    {
+      "name": "compass",
+      "file": "compass.svg"
+    },
+    {
+      "name": "ruler",
+      "file": "ruler.svg"
+    },
+    {
+      "name": "area",
+      "file": "area.svg"
+    },
+    {
+      "name": "floor-plan",
+      "file": "floor-plan.svg"
+    },
+    {
+      "name": "calculator",
+      "file": "calculator.svg"
+    },
+    {
+      "name": "percent",
+      "file": "percent.svg"
+    },
+    {
+      "name": "dollar",
+      "file": "dollar.svg"
+    },
+    {
+      "name": "tag-price",
+      "file": "tag-price.svg"
+    },
+    {
+      "name": "contract",
+      "file": "contract.svg"
+    },
+    {
+      "name": "document",
+      "file": "document.svg"
+    },
+    {
+      "name": "pen-sign",
+      "file": "pen-sign.svg"
+    },
+    {
+      "name": "calendar",
+      "file": "calendar.svg"
+    },
+    {
+      "name": "calendar-check",
+      "file": "calendar-check.svg"
+    },
+    {
+      "name": "clock",
+      "file": "clock.svg"
+    },
+    {
+      "name": "phone",
+      "file": "phone.svg"
+    },
+    {
+      "name": "mail",
+      "file": "mail.svg"
+    },
+    {
+      "name": "agent",
+      "file": "agent.svg"
+    },
+    {
+      "name": "users",
+      "file": "users.svg"
+    },
+    {
+      "name": "shield-check",
+      "file": "shield-check.svg"
+    },
+    {
+      "name": "star",
+      "file": "star.svg"
+    },
+    {
+      "name": "heart",
+      "file": "heart.svg"
+    },
+    {
+      "name": "compare",
+      "file": "compare.svg"
+    },
+    {
+      "name": "filter",
+      "file": "filter.svg"
+    },
+    {
+      "name": "sliders",
+      "file": "sliders.svg"
+    },
+    {
+      "name": "search",
+      "file": "search.svg"
+    },
+    {
+      "name": "sort",
+      "file": "sort.svg"
+    },
+    {
+      "name": "grid-view",
+      "file": "grid-view.svg"
+    },
+    {
+      "name": "list-view",
+      "file": "list-view.svg"
+    },
+    {
+      "name": "camera",
+      "file": "camera.svg"
+    },
+    {
+      "name": "image",
+      "file": "image.svg"
+    },
+    {
+      "name": "video-tour",
+      "file": "video-tour.svg"
+    },
+    {
+      "name": "eye",
+      "file": "eye.svg"
+    },
+    {
+      "name": "share",
+      "file": "share.svg"
+    },
+    {
+      "name": "bookmark",
+      "file": "bookmark.svg"
+    },
+    {
+      "name": "bell",
+      "file": "bell.svg"
+    },
+    {
+      "name": "check-circle",
+      "file": "check-circle.svg"
+    },
+    {
+      "name": "arrow-right",
+      "file": "arrow-right.svg"
+    },
+    {
+      "name": "arrow-left",
+      "file": "arrow-left.svg"
+    },
+    {
+      "name": "chevron-down",
+      "file": "chevron-down.svg"
+    },
+    {
+      "name": "chevron-right",
+      "file": "chevron-right.svg"
+    },
+    {
+      "name": "plus",
+      "file": "plus.svg"
+    },
+    {
+      "name": "x-close",
+      "file": "x-close.svg"
+    },
+    {
+      "name": "menu",
+      "file": "menu.svg"
+    },
+    {
+      "name": "sun",
+      "file": "sun.svg"
+    },
+    {
+      "name": "school",
+      "file": "school.svg"
+    },
+    {
+      "name": "hospital",
+      "file": "hospital.svg"
+    },
+    {
+      "name": "train",
+      "file": "train.svg"
+    },
+    {
+      "name": "walk",
+      "file": "walk.svg"
+    },
+    {
+      "name": "bike",
+      "file": "bike.svg"
+    },
+    {
+      "name": "paw",
+      "file": "paw.svg"
+    },
+    {
+      "name": "dumbbell",
+      "file": "dumbbell.svg"
+    },
+    {
+      "name": "sunrise-view",
+      "file": "sunrise-view.svg"
+    },
+    {
+      "name": "mountain-view",
+      "file": "mountain-view.svg"
+    },
+    {
+      "name": "smart-lock",
+      "file": "smart-lock.svg"
+    },
+    {
+      "name": "solar",
+      "file": "solar.svg"
+    },
+    {
+      "name": "ev-charger",
+      "file": "ev-charger.svg"
+    },
+    {
+      "name": "laundry",
+      "file": "laundry.svg"
+    },
+    {
+      "name": "handshake-deal",
+      "file": "handshake-deal.svg"
+    },
+    {
+      "name": "moving-box",
+      "file": "moving-box.svg"
+    },
+    {
+      "name": "wrench",
+      "file": "wrench.svg"
+    },
+    {
+      "name": "leaf-eco",
+      "file": "leaf-eco.svg"
+    }
+  ]
+}
